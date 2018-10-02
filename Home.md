@@ -1,1 +1,1 @@
-Welcome to the Librean wiki!
+Welcome to the PrawnOS wiki!
