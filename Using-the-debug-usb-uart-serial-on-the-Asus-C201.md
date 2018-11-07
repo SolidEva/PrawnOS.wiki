@@ -7,12 +7,12 @@ To do this you will need the following things:
 4) a serial to usb adapter (some models of arduino work for this!)
 
 The C201 needs to have the following
-'console=ttyS2,115200n8 earlyprintk=ttyS2,115200n8' and 'rockchip.usb_uart=1' in the kernel command line
+`console=ttyS2,115200n8 earlyprintk=ttyS2,115200n8` and `rockchip.usb_uart=1` in the kernel command line
 
 
-**NOTE:  when 'rockchip.usb_uart=1' is set, the usb nearest the display will not work as a usb**
+**NOTE:  when `rockchip.usb_uart=1` is set, the usb nearest the display will not work as a usb**
 
-By default the commandline file built into the PrawnOS linux kernel has 'rockchip.usb_uart=0'
+By default the commandline file built into the PrawnOS linux kernel has `rockchip.usb_uart=0`
 Modifying https://github.com/SolidHal/PrawnOS/blob/master/resources/BuildResources/cmdline and building a new image will get you PrawnOS with usb uart debug.
 
 Cut the spare USB cable. We need the D- which is green, D+ which is white, and ground which is black or shielded.
