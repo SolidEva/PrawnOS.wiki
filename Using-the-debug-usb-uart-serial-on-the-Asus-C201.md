@@ -7,8 +7,9 @@ To do this you will need the following things:
 4) a serial to usb adapter (some models of arduino work for this!)
 
 The C201 needs to have the following
-`console=ttyS2,115200n8 earlyprintk=ttyS2,115200n8` and `rockchip.usb_uart=1` in the kernel command line
+`console=ttyS2,19200n8 earlyprintk=ttyS2,19200n8` and `rockchip.usb_uart=1` in the kernel command line
 
+**Baud rates higher than 19200 cause issues with usb reliability**
 
 **NOTE:  when `rockchip.usb_uart=1` is set, the usb nearest the display will not work as a usb**
 
