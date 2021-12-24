@@ -1,0 +1,1 @@
+for people willing to desolder gru-kevin's wifi chip, its USB D+/D- pins (used for bluetooth) are along the edge facing towards the CPU, the fourth and fifth pin from the hinge.
